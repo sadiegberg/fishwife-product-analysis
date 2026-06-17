@@ -1,0 +1,17 @@
+Product,Category,Protein_g,Price_USD,Launch_Year,Flavor_Type,Country_Source,Collaboration,Sold_Out,Customer_Rating
+Smoked Salmon,Salmon,19,11,2026,Original,Denmark,No,No,5.0
+Smoked Salmon w/ Fly By Jing,Salmon,19,13.33,2022,Spicy,USA,Yes,No,4.9
+Gold Label Smoked Salmon,Salmon,19,12.33,2021,Original,Norway,No,No,4.9
+Smoked Rainbow Trout,Trout,15,11.33,2024,Original,Denmark,No,No,5.0
+Smoked Rainbow Trout with Red Chimichurri,Trout,15,11,2024,Tangy,Denmark,No,No,4.9
+Albacore Tuna with Soy Ginger,Tuna,19,10.66,2023,Asian Inspired,Spain,No,No,4.8
+Albacore Tuna with Spanish Lemon,Tuna,17,10.66,2025,Acidic,South Africa,No,No,5.0
+Albacore Tuna in Olive Oil,Tuna,17,10.66,2024,Original,South Africa,No,No,4.8
+Albacore Tuna in Spicy Olive Oil,Tuna,17,10.66,2025,Spicy,South Africa,No,No,4.9
+Sardines with Preserved Lemon,Sardines,15,10.66,2024,Citrus,Spain,No,No,4.9
+Sardines with Hot Pepper,Sardines,18,10.66,2023,Spicy,Spain,No,No,4.9
+Audrey Hobert Rainbow Trout,Trout,15,11,2024,Original,Denmark,Yes,No,5.0
+Slow Smoked Mackerel with Chili Flakes,Mackerel,15,10.66,2023,Savory,Norway,No,Yes,4.9
+Cantabrian Anchovies in Extra Virgin Olive Oil,Anchovies,4,9,2023,Original,Spain,No,Yes,4.9
+Mussels with Sweet Pepper + Garlic,Mussels,13,10.66,2025,Sweet,Chile,No,Yes,4.9
+Mussels with Basil Pesto,Mussels,14,10.66,2025,Savory,Chile,No,Yes,5.0
