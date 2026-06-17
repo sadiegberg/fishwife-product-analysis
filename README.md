@@ -7,7 +7,7 @@ fastest-growing brands in the premium tinned fish market. This project
 explores Fishwife's product strategy, pricing, nutritional value, 
 sourcing geography, and catalog growth through an interactive Tableau dashboard.
 
-**Tools:** Tableau Desktop, Google Sheets
+**Tools:** Tableau Desktop, Google Sheets | 
 **Data collected:** June 2026 directly from fishwife.us
 
 ---
